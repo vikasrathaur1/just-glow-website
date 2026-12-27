@@ -2,4 +2,5 @@ services:
   - type: web
     name: just-glow-amethi
     runtime: static
+    buildCommand: echo "No build needed"
     staticPublishPath: ./public
