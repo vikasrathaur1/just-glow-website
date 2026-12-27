@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: just-glow-amethi
+    runtime: static
+    staticPublishPath: ./public
